@@ -4,12 +4,6 @@ Fine-tune large language models for domain-specific code generation using **LoRA
 Supports multiple inference backends and includes structured output validation with Pydantic.
 
 ## Pipelne
--pip install -r requirements.txt      
--python prepare_data.py      
--python train.py             
--python inference.py        
--python evaluate.py          
-
 ## Features
 
 - **QLoRA fine-tuning** — 4-bit quantization + LoRA adapters, runs on a single consumer GPU
